@@ -4,7 +4,9 @@ A Streamlit-based dashboard that visualizes key economic indicators including US
 
 ## Features
 
-- Real-time economic data visualization
+- Real-time economic data visualization pulled from FRED
+    - As user inputs the date in the UI and it automatically fetches data from the API
+    - Use calendar date selector to choose your date range and use date slider to adjust the view
 - Interactive date range selection
 - Side-by-side comparison of different economic indicators
 - Key metrics and trend analysis
